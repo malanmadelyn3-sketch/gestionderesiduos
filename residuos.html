@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Gestión de Residuos Electrónicos</title>
+
+<style>
+
+/* GENERAL */
+body{
+  margin:0;
+  font-family:Arial;
+  color:white;
+  text-align:center;
+  background: radial-gradient(circle at center, #0f3d2e 0%, #020d0b 70%);
+  background-attachment: fixed;
+}
+
+body::before{
+  content:"";
+  position:fixed;
+  width:100%;
+  height:100%;
+  background: radial-gradient(circle, rgba(0,255,156,0.15), transparent 70%);
+  top:0;
+  left:0;
+  z-index:-1;
+}
+
+/* MENU */
+nav{
+  background:black;
+  padding:15px;
+}
+nav button{
+  background:none;
+  border:none;
+  color:#00ff9c;
+  font-size:16px;
+  margin:10px;
+  cursor:pointer;
+}
+
+/* SECCIONES */
+.pagina{
+  display:none;
+  padding:30px;
+}
+.activa{
+  display:block;
+}
+
+/* LOGO */
+.logo{
+  width:350px;
+  margin:auto;
+  display:block;
+  animation:zoom 2s infinite alternate;
+}
+@keyframes zoom{
+  from{transform:scale(1);}
+  to{transform:scale(1.1);}
+}
+
+/* TITULOS */
+h1{
+  color:#00ff9c;
+  text-shadow:0 0 20px #00ff9c;
+}
+
+/* GRID */
+.grid{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:20px;
+}
+
+/* CARDS */
+.card{
+  background:#031f19;
+  border:1px solid #00ff9c;
+  border-radius:15px;
+  width:280px;
+  padding:15px;
+}
+
+.card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:10px;
+}
+
+/* PROMOCIONES */
+.promo{
+  background:linear-gradient(135deg,#00ff9c,#003d2e);
+  color:black;
+  border-radius:15px;
+  padding:20px;
+  width:300px;
+  font-weight:bold;
+  box-shadow:0 0 20px #00ff9c;
+}
+
+/* BONUS */
+.bonus{
+  margin-top:25px;
+  padding:20px;
+  background:#00ff9c;
+  color:black;
+  border-radius:15px;
+  font-weight:bold;
+  box-shadow:0 0 20px #00ff9c;
+}
+
+/* GALERIA */
+.galeria{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+}
+.galeria img{
+  width:220px;
+  height:140px;
+  border-radius:10px;
+  transition:0.3s;
+}
+.galeria img:hover{
+  transform:scale(1.1);
+}
+
+/* FORM */
+input, textarea{
+  width:80%;
+  padding:10px;
+  margin:5px;
+  border-radius:8px;
+  border:none;
+}
+
+button.reg{
+  background:#00ff9c;
+  padding:10px;
+  border:none;
+  border-radius:10px;
+}
+
+/* CONTACTO */
+.contacto{
+  background:#031f19;
+  border:1px solid #00ff9c;
+  border-radius:15px;
+  padding:20px;
+  width:300px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav>
+<button onclick="mostrar('inicio')">Inicio</button>
+<button onclick="mostrar('quienes')">Quiénes somos</button>
+<button onclick="mostrar('proceso')">Proceso</button>
+<button onclick="mostrar('promo')">Promociones</button>
+<button onclick="mostrar('galeria')">Galería</button>
+<button onclick="mostrar('contacto')">Contacto</button>
+<button onclick="mostrar('registro')">Registrarse</button>
+</nav>
+
+<!-- INICIO -->
+<div id="inicio" class="pagina activa">
+<img src="https://i.imgur.com/kX3PnHl.png" class="logo">
+<h1>Gestión de Residuos Electrónicos</h1>
+
+<h2>Misión</h2>
+<p>Reducir la contaminación mediante reciclaje y reutilización tecnológica.</p>
+
+<h2>Visión</h2>
+<p>Ser líderes en reciclaje electrónico en Ecuador.</p>
+</div>
+
+<!-- QUIENES -->
+<div id="quienes" class="pagina">
+<h2>👨‍💻 Quiénes Somos</h2>
+
+<p>
+Somos una empresa especializada en la gestión de residuos electrónicos,
+dedicada a la recolección, clasificación, reparación y reutilización
+de equipos tecnológicos.
+</p>
+
+<p>
+Nuestro equipo está formado por técnicos profesionales que trabajan
+para reducir la contaminación ambiental y promover el reciclaje responsable.
+</p>
+
+<div class="grid">
+<div class="card">
+<img src="https://estaticos-cdn.prensaiberica.es/clip/84fa7c4a-4cef-4671-a745-2a07af750c86_source-aspect-ratio_default_0.jpg">
+<p>Equipo técnico especializado en reciclaje electrónico.</p>
+</div>
+</div>
+</div>
+
+<!-- PROCESO -->
+<div id="proceso" class="pagina">
+<h2>♻️ Proceso</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1PISe2qf0SxwC3jl0qeNiYTJSoIsgimvGww&s">
+<h3>Recolección</h3>
+<p>Recibimos equipos electrónicos de hogares, empresas y escuelas.</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNv9-JtOaKqQRUNuI7YA8HzUeN4CwbjLU7hg&s">
+<h3>Clasificación</h3>
+<p>Separamos piezas útiles y materiales reciclables.</p>
+</div>
+
+<div class="card">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCCKusw108sUup0YZ-I0oQrROZTw-7CX7dXw&s">
+<h3>Reparación</h3>
+<p>Reparamos dispositivos para darles una nueva vida útil.</p>
+</div>
+
+</div>
+</div>
+
+<!-- PROMOCIONES -->
+<div id="promo" class="pagina">
+<h2>🔥 PROMOCIONES</h2>
+
+<div class="grid">
+
+<div class="promo">
+♻️ Día del reciclaje><br>
+Primer viernes de cada mes, 20% descuento en todas las reparaciones.<br>
+Promovemos el reciclaje responsable.
+</div>
+
+<div class="promo">
+💻 Repara y ahorra<br><br>
+Computadoras: $120<br>
+Teléfonos: $50<br>
+Servicio técnico garantizado con repuestos de calidad.
+</div>
+
+<div class="promo">
+📍 Cambia tu equipo viejo por uno reacondicionado<br><br>
+Entrega tu equipo antiguo y recibe uno reparado<br>
+a menor precio y en buen estado.
+</div>
+
+
+</div>
+
+<div class="bonus">
+🎉 BONUS: Por reciclar más de 3 dispositivos recibes un accesorio GRATIS 🎉
+</div>
+
+</div>
+
+<!-- GALERIA -->
+<div id="galeria" class="pagina">
+<h2>🖼️ Galería</h2>
+
+<div class="galeria">
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475">
+<img src="https://www.alainet.org/sites/default/files/styles/articulo-ampliada/public/e-waste.jpg?itok=2LzhfxC4">
+<img src="https://images.unsplash.com/photo-1603791440384-56cd371ee9a7">
+<img src="https://images.unsplash.com/photo-1587825140708-dfaf72ae4b04">
+<img src="https://images.unsplash.com/photo-1593642634367-d91a135587b5">
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQY_U7--QaN73QXesExJ-ylU8KUnT617OKzHg&s">
+<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085">
+<img src="https://media.gettyimages.com/id/1496911536/es/foto/primer-plano-de-la-torre-de-la-computadora-y-las-manos-de-un-hombre-que-intenta-encontrar-el.jpg?s=612x612&w=gi&k=20&c=5TgrzhXYFN7E5sKIWUxybt98pWrtI9JyZXOh5mkDcps=">
+<img src="https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d">
+</div>
+
+</div>
+
+<!-- CONTACTO -->
+<div id="contacto" class="pagina">
+<h2>📞 Contacto</h2>
+
+<div class="grid">
+<div class="contacto">📍 Napo, Carlos Julio Arosemena Tola</div>
+<div class="contacto">📱 +593 98 765 4321</div>
+<div class="contacto">📧 reciclaje@eco.com</div>
+</div>
+</div>
+
+<!-- REGISTRO -->
+<div id="registro" class="pagina">
+<h2>📝 Regístrate</h2>
+
+<form>
+<input type="text" placeholder="Nombre completo">
+<input type="email" placeholder="Correo electrónico">
+<input type="password" placeholder="Contraseña">
+<textarea placeholder="Comentario"></textarea>
+<br>
+<button class="reg">Registrarse</button>
+</form>
+</div>
+
+<script>
+function mostrar(id){
+  let paginas=document.querySelectorAll(".pagina");
+  paginas.forEach(p=>p.classList.remove("activa"));
+  document.getElementById(id).classList.add("activa");
+}
+</script>
+
+</body>
+</html>
